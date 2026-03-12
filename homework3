@@ -1,0 +1,10 @@
+let x = 2;       
+let y = 1;       
+let result = 1;  
+
+while (y <= 5) {
+    result = result * x;
+    y++;
+}
+
+console.log(result); 
