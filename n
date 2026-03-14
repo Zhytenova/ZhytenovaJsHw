@@ -1,0 +1,29 @@
+function checkProbabilityTheory(count) {
+    let evenCount = 0;   // лічильник парних
+    let oddCount = 0;    // лічильник непарних
+
+    for (let i = 0; i < count; i++) {
+        // Генеруємо випадкове число від 100 до 1000 включно
+        let rnd = Math.floor(Math.random() * (1000 - 100 + 1)) + 100;
+
+        // Перевірка на парність
+        if (rnd % 2 === 0) {
+            evenCount++;
+        } else {
+            oddCount++;
+        }
+    }
+
+    // Відсоток
+    let evenPercent = (evenCount / count * 100).toFixed(2);
+    let oddPercent = (oddCount / count * 100).toFixed(2);
+
+    
+    console.log("Кількість згенерованих чисел: " + count);
+    console.log("Парних чисел: " + evenCount);
+    console.log("Непарних чисел: " + oddCount);
+    console.log("Відсоток парних: " + evenPercent + "%");
+    console.log("Відсоток непарних: " + oddPercent + "%");
+}
+
+
